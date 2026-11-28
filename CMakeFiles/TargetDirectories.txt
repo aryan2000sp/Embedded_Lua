@@ -1,0 +1,2 @@
+/home/aryan/lua_embedding/CMakeFiles/edit_cache.dir
+/home/aryan/lua_embedding/CMakeFiles/rebuild_cache.dir

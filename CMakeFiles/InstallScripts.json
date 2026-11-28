@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/aryan/lua_embedding/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

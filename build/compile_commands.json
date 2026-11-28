@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/aryan/lua_embedding/build",
+  "command": "/usr/bin/cc    -o CMakeFiles/lua_embedding.dir/src/main.c.o -c /home/aryan/lua_embedding/src/main.c",
+  "file": "/home/aryan/lua_embedding/src/main.c",
+  "output": "CMakeFiles/lua_embedding.dir/src/main.c.o"
+}
+]

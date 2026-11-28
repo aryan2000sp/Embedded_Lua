@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/lua_embedding.dir/link.d CMakeFiles/lua_embedding.dir/src/main.c.o -o lua_embedding  -llua -lm -ldl
